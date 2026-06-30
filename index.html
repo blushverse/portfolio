@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rani Oktaviani— Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio website Rani Oktaviani, Mahasiswa Ilmu Komputer." />
+  <link rel="icon" type="image/png" href="assets/letter r.png">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== CUSTOM CURSOR PETAL ===== -->
+  <div class="petal-cursor" aria-hidden="true"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#home" class="navbar__logo">Rani<span>Oktaviani.</span></a>
+
+      <nav class="navbar__nav" id="navMenu">
+        <a href="#home" class="navbar__link is-active">Home</a>
+        <a href="#about" class="navbar__link">About</a>
+        <a href="#skills" class="navbar__link">Skills</a>
+        <a href="#portfolio" class="navbar__link">Portfolio</a>
+        <a href="#experience" class="navbar__link">Experience</a>
+        <a href="#contact" class="navbar__link">Contact</a>
+      </nav>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HOME / HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero__bg-shape" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Halo, perkenalkan saya</p>
+          <h1 class="hero__title">
+            Rani Oktaviani
+            <span class="hero__title-role">
+             <span id="typing"></span><span class="cursor">|</span>
+          </span>
+          </h1>
+          <p class="hero__desc">
+            Saya merancang antarmuka (UI) yang modern, intuitif, dan berorientasi pada pengalaman 
+            pengguna (UX), mulai dari riset, wireframe, hingga prototype interaktif di Figma.
+          </p>
+          <div class="hero__cta">
+            <a href="#portfolio" class="btn btn--primary">Lihat Karya Saya</a>
+            <a href="#contact" class="btn btn--ghost">Hubungi Saya</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__blob">
+            <img src="image/Foto Rani.jpeg" alt="Foto profil Rani Oktaviani" class="hero__photo" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ME ===== -->
+    <section class="about" id="about">
+      <div class="section-inner">
+        <p class="eyebrow eyebrow--center">Tentang Saya</p>
+        <h2 class="section-title">About Me</h2>
+
+       <div class="about__grid">
+        <div class="about__card">
+          <h3>Biodata Singkat</h3>
+          <ul class="about__list">
+            <li><span>Nama</span>Kadek Rani Oktaviani Prita Dewi</li>
+            <li><span>Domisili</span>Mataram, Nusa Tenggara Barat</li>
+            <li><span>Pendidikan</span>S1 Ilmu Komputer</li>
+            <li><span>Fokus</span>UI/UX Designer</li>
+            <li><span>Minat</span>UI/UX Designer Web & Mobile</li>
+            <li><span>Hobi</span>Memasak, Menggambar, Desain</li>
+          </ul>
+        </div>
+
+        <div class="about__card">
+          <h3>Riwayat Pendidikan</h3>
+          <ol class="timeline">
+            <li class="timeline__item">
+              <p class="timeline__year">2025 — Sekarang</p>
+              <p class="timeline__title">S1 Ilmu Komputer</p>
+              <p class="timeline__sub">Universitas Bumigora</p>
+            </li>
+            <li class="timeline__item">
+              <p class="timeline__year">2022 — 2025</p>
+              <p class="timeline__title">SMA Negeri 9 Mataram</p>
+            </li>
+            <li class="timeline__item">
+              <p class="timeline__year">2019 — 2022</p>
+              <p class="timeline__title">SMP Negeri 1 Mataram</p>
+            </li>
+            <li class="timeline__item">
+              <p class="timeline__year">2013 — 2019</p>
+              <p class="timeline__title">SD Katolik Karya Singaraja</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="about__card about__card--large">
+          <h3>Tentang Saya</h3>
+          <p>Saya adalah mahasiswa yang antusias dalam mempelajari bidang UI/UX Design
+            dan pengembangan web. Saya senang mengubah ide menjadi desain visual yang
+            sederhana, rapi, dan mudah digunakan.</p>
+          <br>
+          <h3>Tujuan Karier</h3>
+          <p>Menjadi UI/UX Designer profesional yang mampu menciptakan pengalaman
+            digital yang nyaman, modern, dan bermanfaat bagi pengguna.</p>
+        </div>
+      </div>
+          </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="skills" id="skills">
+      <div class="section-inner">
+        <p class="eyebrow eyebrow--center">Kemampuan</p>
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills__grid">
+          <div class="skills__col">
+            <h3 class="skills__col-title">Kemampuan Teknis</h3>
+
+            <div class="skillbar" data-skill="90">
+              <div class="skillbar__head">
+                <span>HTML</span>
+                <span class="skillbar__value">90%</span>
+              </div>
+              <div class="skillbar__track"><div class="skillbar__fill"></div></div>
+            </div>
+
+            <div class="skillbar" data-skill="85">
+              <div class="skillbar__head">
+                <span>CSS</span>
+                <span class="skillbar__value">85%</span>
+              </div>
+              <div class="skillbar__track"><div class="skillbar__fill"></div></div>
+            </div>
+
+            <div class="skillbar" data-skill="80">
+              <div class="skillbar__head">
+                <span>JavaScript</span>
+                <span class="skillbar__value">80</span>
+              </div>
+              <div class="skillbar__track"><div class="skillbar__fill"></div></div>
+            </div>
+
+            <div class="skillbar" data-skill="90">
+              <div class="skillbar__head">
+                <span>UI/UX Design</span>
+                <span class="skillbar__value">90%</span>
+              </div>
+              <div class="skillbar__track"><div class="skillbar__fill"></div></div>
+            </div>
+          </div>
+
+          <div class="skills__col">
+            <h3 class="skills__col-title">Kemampuan Non-Teknis</h3>
+
+            <div class="skillbar" data-skill="78">
+              <div class="skillbar__head">
+                <span>Public Speaking</span>
+                <span class="skillbar__value">78%</span>
+              </div>
+              <div class="skillbar__track"><div class="skillbar__fill"></div></div>
+            </div>
+
+            <div class="skillbar" data-skill="90">
+              <div class="skillbar__head">
+                <span>Manajemen Waktu</span>
+                <span class="skillbar__value">90%</span>
+              </div>
+              <div class="skillbar__track"><div class="skillbar__fill"></div></div>
+            </div>
+
+            <div class="skillbar" data-skill="95">
+              <div class="skillbar__head">
+                <span>Kerja Tim</span>
+                <span class="skillbar__value">95%</span>
+              </div>
+              <div class="skillbar__track"><div class="skillbar__fill"></div></div>
+            </div>
+
+            <div class="skillbar" data-skill="88">
+              <div class="skillbar__head">
+                <span>Problem Solving</span>
+                <span class="skillbar__value">88%</span>
+              </div>
+              <div class="skillbar__track"><div class="skillbar__fill"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PORTFOLIO / PROJECTS ===== -->
+    <section class="portfolio" id="portfolio">
+      <div class="section-inner">
+        <p class="eyebrow eyebrow--center">Hasil Karya</p>
+        <h2 class="section-title">Portfolio / Projects</h2>
+
+        <div class="portfolio__grid">
+
+          <article class="project-card">
+            <div class="project-card__media">
+              <img src="image/Portfolio Rani.jpeg" alt="Tampilan project portofolio" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <h3>Personal Portofolio</h3>
+              <p>Untuk menampilkan informasi diri, keterampilan, serta hasil proyek profesional.</p>
+              <ul class="project-card__tags">
+                <li>Figma</li>
+                <li>UI Design</li>
+                <li>Prototype</li>
+              </ul>
+                <a href="https://www.figma.com/proto/4kAZlwouSM5FZIiPAeS9IW/Personal-Portofolio?node-id=145-703&starting-point-node-id=145%3A703&t=EZkIOQ7bEUI8msRP-1"
+                target="_blank"
+                class="project-btn">
+                View Prototype
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__media">
+              <img src="image/Form KTP.jpeg" alt="Tampilan FORM KTP" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <h3>Form Input E-KTP</h3>
+              <p>form input data E-KTP berbasis HTML yang dirancang dengan tampilan sederhana, responsif, dan mudah digunakan.</p>
+              <ul class="project-card__tags">
+                <li>HTML5</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__media">
+              <img src="image/Galery Foto Rani.jpeg" alt="Tampilan project Galeri Foto Interaktif" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <h3>Galeri Foto Interaktif</h3>
+              <p> Website galeri foto sederhana yang dibuat menggunakan HTML dan CSS dengan tata letak responsif dan tampilan yang bersih dan menarik.</p>
+              <ul class="project-card__tags">
+                <li>HTML5</li>
+                <li>CSS</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__media">
+              <img src="image/E-learning.jpeg" alt="Tampilan project Kalkulator Sederhana" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <h3>E-learning</h3>
+              <p>Platform e-learning yang dirancang untuk memudahkan proses belajar secara online dengan menyediakan materi, kursus, dan riwayat pembelajaran dalam satu tempat.</p>
+              <ul class="project-card__tags">
+                <li>Figma</li>
+                <li>UI/UX Design</li>
+                <li>Prototype</li>
+              </ul>
+              <a href="https://www.figma.com/proto/Ug6L5NPQsKZDIxoXugkPYz/Kelompok6_E-Learning?node-id=1768-4762&starting-point-node-id=1768%3A4762&scaling=scale-down-width&content-scaling=fixed&t=0Jjw3FfaKq3gwDqN-1"
+                target="_blank"
+                class="project-btn">
+                View Prototype
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE / ACHIEVEMENT ===== -->
+    <section class="experience" id="experience">
+      <div class="section-inner">
+        <p class="eyebrow eyebrow--center">Perjalanan</p>
+        <h2 class="section-title">Experience &amp; Achievement</h2>
+
+        <div class="experience__grid">
+          <div class="experience__block">
+            <h3 class="experience__heading">Pengalaman Organisasi</h3>
+            <div class="experience__item">
+              <p class="experience__period">2022 — 2024</p>
+              <p class="experience__role">Anggota Pramuka</p>
+              <p class="experience__detail">Berpartisipasi dalam berbagai kegiatan kepramukaan untuk mengembangkan disiplin, kepemimpinan, kerja sama tim, dan tanggung jawab.</p>
+            </div>
+            <div class="experience__item">
+              <p class="experience__period">2023 — 2025</p>
+              <p class="experience__role">Anggota OSIS</p>
+              <p class="experience__detail">Berkontribusi dalam pelaksanaan kegiatan sekolah serta bekerja sama dengan tim untuk mendukung berbagai program dan acara sekolah.</p>
+            </div>
+          </div>
+
+        <div class="experience__block">
+          <h3 class="experience__heading">Sertifikat</h3>
+          <ul class="cert-list">
+            <li class="cert-row">
+              <img src="image/serifikat cisco.jpg" alt="Sertifikat Introduction to Cybersecurity" class="cert-row__thumb popup-img" loading="lazy" />
+              <div class="cert-row__text">
+                <p class="cert-row__name">Introduction to Cybersecurity</p>
+                <p class="cert-row__source">Cisco Networking Academy</p>
+            </div>
+          </li>
+          <li class="cert-row">
+            <img src="image/kecerdasan ai.jpg" alt="Sertifikat Kecerdasan Buatan (AI) untuk Pemula" class="cert-row__thumb popup-img" loading="lazy" />          
+            <div class="cert-row__text">
+              <p class="cert-row__name">Kecerdasan Buatan (AI) untuk Pemula</p>
+              <p class="cert-row__source">HP LIFE</p>
+            </div>
+          </li>
+          <li class="cert-row">
+            <img src="image/sertifikat vb.jpeg" alt="Sertivikat Vidya Bhakti" class="cert-row__thumb popup-img" loading="lazy" />
+            <div class="cert-row__text">
+              <p class="cert-row__name">Vidya Bhakti</p>
+              <p class="cert-row__source">KMHD Universitas Bumigora</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+          <div class="experience__block">
+            <h3 class="experience__heading">Prestasi</h3>
+            <ul class="badge-list">
+              <li>Peraih Medali Perunggu Cabang Olahraga Renang pada Pekan Olahraga Provinsi (PORPROV) Bali Tahun 2019.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="section-inner">
+        <p class="eyebrow eyebrow--center">Mari Terhubung</p>
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact__grid">
+          <div class="contact__info">
+            <p class="contact__lead">
+              Punya project, peluang kolaborasi, atau sekadar ingin menyapa?
+              Silakan kirim pesan melalui form di samping atau lewat kanal di bawah ini.
+            </p>
+
+            <ul class="contact__list">
+              <li>
+                <span class="contact__icon" aria-hidden="true">✉</span>
+                <a href="mailto:ranioktaviani.1026@gmail.com">ranioktaviani.1026@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact__icon" aria-hidden="true">☎</span>
+                <a href="tel:+6281234567890">+62 812-6161-0046</a>
+              </li>
+            </ul>
+
+           <div class="contact__social">
+              <a href="https://instagram.com/ranivianyyy" class="social-btn" target="_blank">
+                  <i class="fab fa-instagram"></i>
+              </a>
+
+              <a href="https://www.linkedin.com/in/rani-oktaviani-8576a4419" class="social-btn" target="_blank">
+                  <i class="fab fa-linkedin-in"></i>
+              </a>
+
+              <a href="https://github.com/blushverse" class="social-btn" target="_blank">
+                  <i class="fab fa-github"></i>
+              </a>
+          </div>
+      </div> 
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Nama</label>
+              <input type="text" id="name" name="name" placeholder="Nama lengkap kamu" autocomplete="name" />
+              <span class="form-error" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" autocomplete="email" />
+              <span class="form-error" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tulis pesanmu di sini..."></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--block">Kirim Pesan</button>
+
+            <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+  <p>Thanks for visiting my portfolio <span class="love">♡</span></p>
+  <p>Designed &amp; Developed by <strong>Rani Oktaviani</strong>.</p>
+</footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+<!-- Popup Sertifikat -->
+    <div class="popup" id="popup">
+        <span class="popup-close">&times;</span>
+        <img id="popup-image" src="" alt="Preview Sertifikat">
+    </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
